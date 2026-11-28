@@ -37,7 +37,7 @@ const showPhotoViewer=(src,alt,caption='')=>{
 };
 
 const exps=[
- {role:'Head of Marketing · Co-founder',org:'Lel-Ong',period:'2024 – now',description:'Leading brand, content, and O2O campaigns for a preloved fashion startup.',image:'IMAGES/KELOMPOK_TERFAVORIT.jpg',alt:'Foto kelompok terfavorit Lel-Ong',tone:'y'},
+ {role:'Head of Marketing · Co-founder',org:'Lel-Ong',period:'Tugas Besar Manor',description:'Leading brand, content, and O2O campaigns for a preloved fashion startup.',image:'IMAGES/KELOMPOK_TERFAVORIT.jpg',alt:'Foto kelompok terfavorit Lel-Ong',tone:'y'},
  {role:'Producer & Coordinator',org:'Catatan Akhir Sekolah (CAS)',period:'Pengalaman Kepanitiaan',description:'Menjadi produser dan koordinator dalam proyek Catatan Akhir Sekolah (CAS).',image:'IMAGES/PRODUSERCAS.jpg',alt:'Foto proyek Catatan Akhir Sekolah (CAS)',tone:'y'},
  {role:'Jurnalis Sastra',org:'Organisasi Jurnalis Sastra',period:'Organisasi',description:'Writing and editing stories and features for a literary community.',image:'IMAGES/JURSAS.jpg',alt:'Foto kegiatan Jurnalis Sastra',tone:'p'},
  {role:'Wakil Ketua MPK',org:'MPK-OSIS',period:'Organisasi',description:'',image:'IMAGES/WAKILMPK.jpg',alt:'Foto Wakil MPK',tone:'p'}
