@@ -11,7 +11,7 @@ function folder(ic, tone){
 
 /* ---------- data (edit me) ---------- */
 const skills=[['System analysis','bolt','y'],['Film Production & Scheduling','clapperboard','p'],['Frontend Web Development','heart','y'],['Cross-functional Communication & Coordination','fly','p']];
-const tools=[['Python, HTML/CSS/JS','bolt','p'],['VS Code, Git / GitHub','star','y'],['Capcut','fly','p'],['Figma, Notion, Google Workspace','heart','y']];
+const tools=[['Python, HTML/CSS/JS','bolt','p'],['VS Code, Git / GitHub','star','y'],['Capcut','fly','p'],['Google Workspace','heart','y']];
 const languages=['Indonesian (Native)','English (Intermediate)','Spanish (Basic\u2013Conversational)'];
 const badge=(a)=>a.map(([n,i,t])=>`<div class="badge"><div class="folder" style="width:64px">${folder(i,t)}</div>${n}</div>`).join('');
 skillBadges.innerHTML=badge(skills); toolBadges.innerHTML=badge(tools);
@@ -40,7 +40,7 @@ const exps=[
  {role:'Head of Marketing · Co-founder',org:'Lel-Ong',period:'Tugas Besar Manor',description:'Leading brand, content, and O2O campaigns for a preloved fashion startup.',image:'IMAGES/KELOMPOK_TERFAVORIT.jpg',alt:'Foto kelompok terfavorit Lel-Ong',tone:'y'},
  {role:'Producer & Coordinator',org:'Catatan Akhir Sekolah (CAS)',period:'Pengalaman Kepanitiaan',description:'Menjadi produser dan koordinator dalam proyek Catatan Akhir Sekolah (CAS).',image:'IMAGES/PRODUSERCAS.jpg',alt:'Foto proyek Catatan Akhir Sekolah (CAS)',tone:'y'},
  {role:'Jurnalis Sastra',org:'Organisasi Jurnalis Sastra',period:'Organisasi',description:'Writing and editing stories and features for a literary community.',image:'IMAGES/JURSAS.jpg',alt:'Foto kegiatan Jurnalis Sastra',tone:'p'},
- {role:'Wakil Ketua MPK',org:'MPK-OSIS',period:'Organisasi',description:'',image:'IMAGES/WAKILMPK.jpg',alt:'Foto Wakil MPK',tone:'p'}
+ {role:'Wakil Ketua MPK',org:'MPK-OSIS',period:'Organisasi',description:'',image:'IMAGES/WAKILMPK.jpg',alt:'Foto saya',tone:'p'}
 ];
 const education=[
  {title:'Information System',institution:'Universitas Tanjungpura',period:'Currently studying',description:'Studying Information Systems, where technology, management, and business meet.'},
